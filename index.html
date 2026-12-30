@@ -12,10 +12,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Libre+Franklin:wght@300;400;500;600&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --ink:#191c17; --ink-soft:#3d423a; --muted:#707668;
-    --paper:#f7f4ec; --paper-2:#efe8d9; --line:#ddd2ba;
-    --bottle:#222e1c; --bottle-deep:#12180f;
-    --brass:#a8854f; --brass-soft:#cdb07f;
+    --ink:#191c17; --ink-soft:#3d423a; --muted:#6d7268;
+    --paper:#f6f5f0; --paper-2:#e9ede2; --line:#d6dbc9;
+    --bottle:#26361f; --bottle-deep:#10170e;
+    --moss:#55684c; --sage:#a9bda0;
+    --brass:#cfc7ae; --brass-soft:#e6e0cd;
     --serif:"Cormorant Garamond",Georgia,serif;
     --sans:"Libre Franklin",system-ui,-apple-system,sans-serif;
   }
@@ -28,48 +29,48 @@
   button{font-family:inherit;cursor:pointer}
   .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
   section{scroll-margin-top:72px}
-  ::selection{background:var(--brass);color:#fff}
+  ::selection{background:var(--moss);color:#fff}
 
-  .ribbon{background:var(--bottle-deep);color:#c9c0a6;text-align:center;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;padding:8px 16px}
+  .ribbon{background:var(--bottle-deep);color:#bcc5ae;text-align:center;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;padding:8px 16px}
   .ribbon b{color:var(--brass-soft);font-weight:600}
 
-  header{position:sticky;top:0;z-index:60;background:rgba(18,24,15,.94);backdrop-filter:blur(10px);color:#f2ecdd}
+  header{position:sticky;top:0;z-index:60;background:rgba(18,24,15,.94);backdrop-filter:blur(10px);color:#eef0e6}
   .bar{display:flex;align-items:center;gap:20px;min-height:64px}
   .wordmark{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
-  .wordmark span{color:var(--brass-soft)}
+  .wordmark span{color:var(--sage)}
   nav.main{display:flex;gap:22px;margin-left:auto}
-  nav.main a{text-decoration:none;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#d8d0ba;padding:10px 2px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
-  nav.main a:hover{color:#fff;border-bottom-color:var(--brass)}
-  .lang{display:flex;border:1px solid rgba(205,176,127,.45);border-radius:999px;overflow:hidden;flex:none}
-  .lang button{border:0;background:transparent;padding:8px 13px;min-height:36px;font-size:12px;letter-spacing:.1em;color:#c9c0a6}
-  .lang button.on{background:var(--brass);color:#171407;font-weight:600}
-  .cta-btn{display:inline-block;background:var(--brass);color:#171407;text-decoration:none;padding:11px 22px;font-weight:500;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--brass);transition:.25s;white-space:nowrap}
+  nav.main a{text-decoration:none;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#ccd3c2;padding:10px 2px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+  nav.main a:hover{color:#fff;border-bottom-color:var(--sage)}
+  .lang{display:flex;border:1px solid rgba(169,189,160,.45);border-radius:999px;overflow:hidden;flex:none}
+  .lang button{border:0;background:transparent;padding:8px 13px;min-height:36px;font-size:12px;letter-spacing:.1em;color:#bcc5ae}
+  .lang button.on{background:var(--brass);color:#141a10;font-weight:600}
+  .cta-btn{display:inline-block;background:var(--brass);color:#141a10;text-decoration:none;padding:11px 22px;font-weight:500;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--brass);transition:.25s;white-space:nowrap}
   .cta-btn:hover{background:transparent;color:var(--brass-soft)}
-  .menu-btn{display:none;margin-left:auto;background:none;border:1px solid rgba(205,176,127,.45);width:44px;height:44px;font-size:18px;color:#f2ecdd}
+  .menu-btn{display:none;margin-left:auto;background:none;border:1px solid rgba(169,189,160,.45);width:44px;height:44px;font-size:18px;color:#eef0e6}
   @media (max-width:920px){
     nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bottle-deep);flex-direction:column;gap:0;padding:8px 24px 18px}
     nav.main.open{display:flex}
-    nav.main a{padding:15px 2px;border-bottom:1px solid rgba(205,176,127,.18);font-size:14px}
+    nav.main a{padding:15px 2px;border-bottom:1px solid rgba(169,189,160,.18);font-size:14px}
     .menu-btn{display:block}
     header .cta-btn{display:none}
   }
 
-  .hero{position:relative;color:#f6f1e2;overflow:hidden;background:var(--bottle-deep)}
+  .hero{position:relative;color:#f2f4ea;overflow:hidden;background:var(--bottle-deep)}
   .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;opacity:.58}
   .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,18,11,.88),rgba(14,18,11,.55) 55%,rgba(14,18,11,.25)),linear-gradient(180deg,transparent 55%,rgba(14,18,11,.9))}
   .hero-in{position:relative;z-index:1;padding:clamp(76px,13vh,132px) 0 clamp(52px,8vh,80px);max-width:860px}
-  .eyebrow{font-size:12.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--brass-soft);margin:0 0 26px}
+  .eyebrow{font-size:12.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--sage);margin:0 0 26px}
   h1{font-family:var(--serif);font-weight:500;font-size:clamp(46px,7.6vw,84px);line-height:1.06;margin:0 0 28px}
-  h1 em{font-style:italic;color:var(--brass-soft)}
-  .hero .pitch{font-size:clamp(16.5px,2.2vw,19.5px);line-height:1.75;color:#ece4cf;max-width:600px;margin:0 0 42px}
+  h1 em{font-style:italic;color:var(--sage)}
+  .hero .pitch{font-size:clamp(16.5px,2.2vw,19.5px);line-height:1.75;color:#e8ebdd;max-width:600px;margin:0 0 42px}
   .hero-actions,.cta-row{display:flex;flex-wrap:wrap;gap:14px}
   .cta-row{justify-content:center}
-  .btn-solid{background:var(--brass);border:1px solid var(--brass);color:#171407;text-decoration:none;font-weight:500;padding:16px 32px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;transition:.25s}
-  .btn-solid:hover{background:transparent;color:#f0e6cf}
-  .btn-ghost{border:1px solid rgba(240,230,207,.55);color:#f0e6cf;text-decoration:none;padding:16px 32px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;transition:.25s}
-  .btn-ghost:hover{border-color:#f0e6cf;background:rgba(240,230,207,.08)}
-  .proof{position:relative;z-index:1;border-top:1px solid rgba(205,176,127,.35);padding:22px 0 28px;display:flex;flex-wrap:wrap;gap:8px 0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#e3d9bd}
-  .proof span{padding-right:22px;margin-right:22px;border-right:1px solid rgba(205,176,127,.35)}
+  .btn-solid{background:var(--brass);border:1px solid var(--brass);color:#141a10;text-decoration:none;font-weight:500;padding:16px 32px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;transition:.25s}
+  .btn-solid:hover{background:transparent;color:#eef0e6}
+  .btn-ghost{border:1px solid rgba(238,240,230,.55);color:#eef0e6;text-decoration:none;padding:16px 32px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;transition:.25s}
+  .btn-ghost:hover{border-color:#eef0e6;background:rgba(238,240,230,.08)}
+  .proof{position:relative;z-index:1;border-top:1px solid rgba(169,189,160,.35);padding:22px 0 28px;display:flex;flex-wrap:wrap;gap:8px 0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#d5dcc8}
+  .proof span{padding-right:22px;margin-right:22px;border-right:1px solid rgba(169,189,160,.35)}
   .proof span:last-child{border-right:0;padding-right:0;margin-right:0}
   .proof b{color:#fff;font-weight:600}
 
@@ -81,97 +82,95 @@
   .sec-head{text-align:center;max-width:700px;margin:0 auto clamp(44px,6vw,64px)}
   h2{font-family:var(--serif);font-weight:500;font-size:clamp(38px,5.6vw,58px);line-height:1.1;margin:0 0 14px}
   .sec-head .lead{font-size:17px;color:var(--ink-soft);margin:0}
-  .rule{width:64px;height:1px;background:var(--brass);margin:22px auto 0}
+  .rule{width:64px;height:1px;background:var(--moss);margin:22px auto 0}
 
   .standout{padding:clamp(56px,8vw,88px) 0 clamp(8px,2vw,20px)}
-  .standout-head{display:grid;grid-template-columns:1.2fr .8fr;gap:20px 64px;align-items:end;margin-bottom:clamp(36px,5vw,52px)}
+  .standout-head{text-align:center;max-width:700px;margin:0 auto clamp(40px,5vw,56px)}
   .standout-head h2{margin:0}
-  .standout-head h2 em{font-style:italic;color:var(--brass)}
-  .standout-head .lead{font-size:17px;color:var(--ink-soft);margin:0;max-width:420px;justify-self:end}
-  @media (max-width:760px){.standout-head{grid-template-columns:1fr}.standout-head .lead{justify-self:start}}
+  .standout-head h2 em{font-style:italic;color:var(--moss)}
   .strengths{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(40px,6vw,80px);list-style:none;margin:0;padding:0}
   @media (max-width:760px){.strengths{grid-template-columns:1fr}}
   .strength{display:grid;grid-template-columns:44px 1fr;gap:6px 14px;padding:24px 0;border-top:1px solid var(--line)}
-  .strength .no{font-family:var(--serif);font-size:16px;letter-spacing:.22em;color:var(--brass);padding-top:7px}
+  .strength .no{font-family:var(--serif);font-size:16px;letter-spacing:.22em;color:var(--moss);padding-top:7px}
   .strength h3{font-family:var(--serif);font-weight:600;font-size:clamp(24px,2.8vw,29px);line-height:1.2;margin:0;color:var(--bottle)}
   .strength p{grid-column:2;margin:0;font-size:15.5px;color:var(--ink-soft);max-width:440px}
 
   .offers{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3.5vw,40px)}
   @media (max-width:840px){.offers{grid-template-columns:1fr}}
-  .offer{background:#fdfbf6;border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+  .offer{background:#fbfcf8;border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
   .offer .ph{aspect-ratio:16/9.5;overflow:hidden}
   .offer .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
   .offer:hover .ph img{transform:scale(1.04)}
   .offer .body{padding:clamp(26px,3.5vw,40px);display:flex;flex-direction:column;flex:1}
-  .offer .no{font-family:var(--serif);font-size:17px;letter-spacing:.28em;color:var(--brass);margin:0 0 10px}
+  .offer .no{font-family:var(--serif);font-size:17px;letter-spacing:.28em;color:var(--moss);margin:0 0 10px}
   .offer h3{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.4vw,34px);line-height:1.15;margin:0 0 10px;color:var(--bottle)}
   .offer .promise{font-size:16.5px;color:var(--ink-soft);margin:0 0 20px}
   .offer ul{list-style:none;margin:0 0 26px;padding:0}
-  .offer li{padding:10px 0 10px 26px;border-top:1px solid #eae1cc;position:relative;font-size:15.5px;color:var(--ink-soft)}
-  .offer li::before{content:"—";position:absolute;left:0;color:var(--brass)}
-  .offer .go{margin-top:auto;align-self:flex-start;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--brass);padding-bottom:5px;font-weight:500}
-  .offer .go:hover{color:var(--brass)}
-  .offer.dark{background:var(--bottle);border-color:var(--bottle);color:#efe9d8}
-  .offer.dark h3{color:#f6f1e2}
-  .offer.dark .promise{color:#d5cbaf}
-  .offer.dark li{border-top-color:rgba(205,176,127,.25);color:#e6dec8}
-  .offer.dark .big{font-family:var(--serif);font-style:italic;font-size:clamp(34px,4.6vw,48px);line-height:1.25;color:var(--brass-soft);padding:clamp(30px,4vw,48px) clamp(26px,3.5vw,40px) 0;margin:0}
+  .offer li{padding:10px 0 10px 26px;border-top:1px solid #e2e6d6;position:relative;font-size:15.5px;color:var(--ink-soft)}
+  .offer li::before{content:"—";position:absolute;left:0;color:var(--moss)}
+  .offer .go{margin-top:auto;align-self:flex-start;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--moss);padding-bottom:5px;font-weight:500}
+  .offer .go:hover{color:var(--moss)}
+  .offer.dark{background:var(--bottle);border-color:var(--bottle);color:#ecefe3}
+  .offer.dark h3{color:#f2f4ea}
+  .offer.dark .promise{color:#c3cdb6}
+  .offer.dark li{border-top-color:rgba(169,189,160,.25);color:#dde3d2}
+  .offer.dark .big{font-family:var(--serif);font-style:italic;font-size:clamp(34px,4.6vw,48px);line-height:1.25;color:var(--sage);padding:clamp(30px,4vw,48px) clamp(26px,3.5vw,40px) 0;margin:0}
 
   .cta-band{background:var(--paper-2);border-block:1px solid var(--line);text-align:center;padding:clamp(48px,7vw,72px) 20px}
   .cta-band h2{font-size:clamp(30px,4.4vw,44px)}
   .cta-band p{color:var(--ink-soft);margin:0 auto 30px;max-width:520px;font-size:16.5px}
-  .btn-dark{background:var(--bottle);border:1px solid var(--bottle);color:#f2ecdd;text-decoration:none;font-weight:500;padding:16px 32px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;transition:.25s}
+  .btn-dark{background:var(--bottle);border:1px solid var(--bottle);color:#eef0e6;text-decoration:none;font-weight:500;padding:16px 32px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;transition:.25s}
   .btn-dark:hover{background:transparent;color:var(--bottle)}
   .btn-line{border:1px solid var(--bottle);color:var(--bottle);text-decoration:none;padding:16px 32px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;transition:.25s}
-  .btn-line:hover{background:var(--bottle);color:#f2ecdd}
+  .btn-line:hover{background:var(--bottle);color:#eef0e6}
 
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,5vw,64px)}
   @media (max-width:780px){.steps{grid-template-columns:1fr;gap:36px}}
-  .step{border-top:1px solid var(--brass);padding-top:26px}
-  .step .n{font-family:var(--serif);font-size:52px;line-height:1;color:var(--brass);margin:0 0 14px}
+  .step{border-top:1px solid var(--moss);padding-top:26px}
+  .step .n{font-family:var(--serif);font-size:52px;line-height:1;color:var(--moss);margin:0 0 14px}
   .step h3{font-family:var(--serif);font-weight:600;font-size:27px;margin:0 0 8px;color:var(--bottle)}
   .step p{margin:0;color:var(--ink-soft);font-size:16px}
 
-  .quotes-sec{background:var(--bottle-deep);color:#efe9d8}
-  .quotes-sec h2{color:#f6f1e2}
+  .quotes-sec{background:var(--bottle-deep);color:#ecefe3}
+  .quotes-sec h2{color:#f2f4ea}
   .quotes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px)}
   @media (max-width:820px){.quotes{grid-template-columns:1fr}}
   blockquote{margin:0}
-  blockquote .mark{font-family:var(--serif);font-size:64px;line-height:.6;color:var(--brass);display:block;margin-bottom:22px}
-  blockquote p{font-family:var(--serif);font-size:clamp(23px,3vw,29px);line-height:1.5;font-style:italic;margin:0 0 24px}
-  blockquote footer{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#bdb294}
-  blockquote footer b{display:block;color:var(--brass-soft);font-weight:600;margin-bottom:3px}
+  blockquote .mark{font-family:var(--serif);font-size:64px;line-height:.6;color:var(--sage);display:block;margin-bottom:22px}
+  blockquote p{font-family:var(--serif);font-size:clamp(21px,2.6vw,26px);line-height:1.58;font-style:italic;margin:0 0 24px}
+  blockquote footer{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#aebba2}
+  blockquote footer b{display:block;color:var(--sage);font-weight:600;margin-bottom:3px}
 
   .about-grid{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:clamp(36px,6vw,76px);align-items:center}
   @media (max-width:820px){.about-grid{grid-template-columns:1fr}}
-  .portrait{aspect-ratio:4/5;border:1px solid var(--line);background:linear-gradient(160deg,var(--paper-2),#e0d4b8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:28px}
-  .portrait .mono{font-family:var(--serif);font-size:72px;font-weight:500;color:var(--bottle);line-height:1;border:1px solid var(--brass);border-radius:50%;width:138px;height:138px;display:flex;align-items:center;justify-content:center}
+  .portrait{aspect-ratio:4/5;border:1px solid var(--line);background:linear-gradient(160deg,var(--paper-2),#ccd6bf);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:28px}
+  .portrait .mono{font-family:var(--serif);font-size:72px;font-weight:500;color:var(--bottle);line-height:1;border:1px solid var(--moss);border-radius:50%;width:138px;height:138px;display:flex;align-items:center;justify-content:center}
   .portrait p{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);max-width:220px;line-height:1.8}
   .about-txt h2{margin-bottom:18px}
   .about-txt>p{font-size:17.5px;color:var(--ink-soft);margin:0 0 18px;max-width:620px}
   .about-txt>p strong{font-weight:500;color:var(--ink)}
   .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-  .badges span{border:1px solid var(--brass);color:var(--bottle);padding:9px 16px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+  .badges span{border:1px solid var(--moss);color:var(--bottle);padding:9px 16px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
 
-  .contact{position:relative;color:#efe9d8;text-align:center;overflow:hidden;background:var(--bottle-deep)}
+  .contact{position:relative;color:#ecefe3;text-align:center;overflow:hidden;background:var(--bottle-deep)}
   .contact img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;opacity:.34}
   .contact::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,18,11,.82),rgba(14,18,11,.62) 50%,rgba(14,18,11,.9))}
   .contact .wrap{position:relative;z-index:1;padding-top:clamp(84px,12vw,136px);padding-bottom:clamp(84px,12vw,136px)}
-  .contact h2{color:#f6f1e2;max-width:760px;margin:0 auto 16px}
-  .contact .lead{color:#d5cbaf;max-width:540px;margin:0 auto 42px;font-size:17px}
-  .contact-meta{margin-top:48px;display:flex;flex-wrap:wrap;gap:10px 38px;justify-content:center;font-size:14.5px;color:#d8d0ba;letter-spacing:.05em}
-  .contact-meta a{text-decoration:none;border-bottom:1px solid rgba(205,176,127,.5);padding-bottom:2px}
+  .contact h2{color:#f2f4ea;max-width:760px;margin:0 auto 16px}
+  .contact .lead{color:#c3cdb6;max-width:540px;margin:0 auto 42px;font-size:17px}
+  .contact-meta{margin-top:48px;display:flex;flex-wrap:wrap;gap:10px 38px;justify-content:center;font-size:14.5px;color:#ccd3c2;letter-spacing:.05em}
+  .contact-meta a{text-decoration:none;border-bottom:1px solid rgba(169,189,160,.5);padding-bottom:2px}
   .contact-meta a:hover{color:#fff}
-  footer.site{background:var(--bottle-deep);color:#8f8a76;border-top:1px solid rgba(205,176,127,.16);padding:26px 0 calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:13px}
+  footer.site{background:var(--bottle-deep);color:#8b927f;border-top:1px solid rgba(169,189,160,.16);padding:26px 0 calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:13px}
   @media (min-width:761px){footer.site{padding-bottom:26px}}
   footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
 
   .sticky-cta{display:none}
   @media (max-width:760px){
-    .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(18,24,15,.97);border-top:1px solid rgba(205,176,127,.4);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));gap:10px}
+    .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(18,24,15,.97);border-top:1px solid rgba(169,189,160,.4);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));gap:10px}
     .sticky-cta a{flex:1;text-align:center;text-decoration:none;padding:14px 6px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
-    .sticky-cta .call{border:1px solid rgba(240,230,207,.55);color:#f0e6cf}
-    .sticky-cta .book{background:var(--brass);color:#171407}
+    .sticky-cta .call{border:1px solid rgba(238,240,230,.55);color:#eef0e6}
+    .sticky-cta .book{background:var(--brass);color:#141a10}
   }
 </style>
 </head>
@@ -203,8 +202,8 @@
   <div class="wrap">
     <div class="hero-in">
       <p class="eyebrow" data-i18n="hero_eyebrow">Sara Haij · Restaurangkonsult · Dip WSET</p>
-      <h1 data-i18n="hero_h1">Mer försäljning. Bättre service. En vinlista <em>gästerna minns.</em></h1>
-      <p class="pitch" data-i18n="hero_pitch">Jag hjälper krögare och chefer att öka omsättningen — med vin, cocktails och personal som säljer med kunskap, inte med påtryckningar.</p>
+      <h1 data-i18n="hero_h1">Bättre drift – <em>starkare affärer.</em></h1>
+      <p class="pitch" data-i18n="hero_pitch">Merförsäljning, bättre service och en vinlista gästerna minns. Jag hjälper krögare och chefer att öka omsättningen — med vin, cocktails och personal som säljer med kunskap, inte med påtryckningar.</p>
       <div class="hero-actions">
         <a class="btn-solid" href="#kontakt" data-i18n="book">Boka ett samtal</a>
         <a class="btn-ghost" href="tel:+46708495667">0708-495667</a>
@@ -212,10 +211,9 @@
     </div>
     <div class="proof">
       <span><b>Dip WSET</b></span>
-      <span data-i18n="proof1"><b>11 år</b> Finnhamn</span>
-      <span>Fäviken · VYN</span>
-      <span>108 Köpenhamn · Sepia Sydney</span>
-      <span data-i18n="proof2">Jury: Bartenders Choice Awards &amp; Årets servitör</span>
+      <span data-i18n="proof1">Gedigen erfarenhet av fine dining</span>
+      <span data-i18n="proof2">Omfattande erfarenhet av restaurangdrift</span>
+      <span data-i18n="proof3">Vin · Cocktails · Service</span>
     </div>
   </div>
 </section>
@@ -228,7 +226,7 @@
   <div class="wrap">
     <div class="standout-head">
       <h2 data-i18n="strengths_h2">Där Sara <em>gör skillnad</em></h2>
-      <p class="lead" data-i18n="strengths_lead">Det som skiljer en bra restaurang från en lönsam — och minnesvärd.</p>
+      <div class="rule"></div>
     </div>
     <ol class="strengths">
       <li class="strength">
@@ -377,12 +375,12 @@
     <div class="quotes">
       <blockquote>
         <span class="mark">”</span>
-        <p data-i18n="q1">Med Sara kommer struktur. Hon byggde upp vår vinlista, numera en av de finaste i skärgården. Vi har fått konferenser tack vare den — och båtfolket gör ett extrastopp för middagen.</p>
+        <p data-i18n="q1">Med Sara kommer struktur. Personal, ekonomi, inköp, bröllop och konferenser – alla led är säkerställda. Sara var med oss från starten 2013. Hon har satt alla rutiner och byggt upp vår vinlista som numera är en av de finaste i skärgården. Vi har fått konferenser tack vare den och båtfolket gör ett extrastopp för att äta en god middag med gott att dricka till.</p>
         <footer><b>Katarina Vinell</b>Finnhamns Arkipelag</footer>
       </blockquote>
       <blockquote>
         <span class="mark">”</span>
-        <p data-i18n="q2">Sara hjälpte oss att skapa en personlig och spännande vinlista som passar Rikstolvan och våra gäster. Hon gör vinvärlden tillgänglig också för en lite ovan publik.</p>
+        <p data-i18n="q2">Med stor kunskap, nyfikenhet och lyhördhet har Sara hjälpt oss att skapa en personlig och spännande vinlista som passar Rikstolvan och våra gäster. Hon har en förmåga att hitta spännande naturviner och göra vinvärlden tillgänglig också för en lite ovan publik. Sara är dessutom en genuin, varm och generös person som det är ett stort nöje att samarbeta med.</p>
         <footer><b>Bea &amp; Staffan</b>Rikstolvan, Österlen</footer>
       </blockquote>
     </div>
@@ -396,14 +394,14 @@
       <p data-i18n="portrait_note">Porträttfoto kommer — plats för Saras egna bilder</p>
     </div>
     <div class="about-txt">
-      <h2 data-i18n="about_h2">Sara Haij</h2>
-      <p data-i18n="about_p1">Restaurangkonsult med <strong>11 år bakom vinlistan på Finnhamn</strong> och erfarenhet från Fäviken Magasinet, VYN, 108 i Köpenhamn och Sepia i Sydney.</p>
-      <p data-i18n="about_p2">Barchef, restaurangchef och F&amp;B-chef — jag vet vad både volymkrogen och fine dining kräver för att lyckas.</p>
+      <h2 data-i18n="about_h2">Hej, jag är Sara</h2>
+      <p data-i18n="about_p1">Jag har tillbringat <strong>över ett decennium bakom vinlistan på Finnhamn</strong>, med nedslag på Fäviken Magasinet, VYN, 108 i Köpenhamn och Sepia i Sydney.</p>
+      <p data-i18n="about_p2">Som barchef, restaurangchef och F&amp;B-chef har jag lärt mig vad som får både volymkrogen och fine dining att fungera: människor som trivs, rutiner som håller och dryck som gästerna minns. Det är den erfarenheten jag tar med mig in i varje uppdrag.</p>
       <div class="badges">
         <span>WSET Diploma</span>
         <span data-i18n="badge2">Internationell sommelier</span>
-        <span data-i18n="badge3">Jury · Bartenders Choice Awards</span>
-        <span data-i18n="badge4">Jury · Årets servitör</span>
+        <span data-i18n="badge3">Fine dining</span>
+        <span data-i18n="badge4">Restaurangdrift &amp; ledarskap</span>
       </div>
     </div>
   </div>
@@ -448,13 +446,13 @@
     nav_offers:'Hire Sara for', nav_how:'How it works', nav_quotes:'Testimonials', nav_about:'About Sara',
     book:'Book a call',
     hero_eyebrow:'Sara Haij · Restaurant consultant · Dip WSET',
-    hero_h1:'More sales. Better service. A wine list <em>guests remember.</em>',
-    hero_pitch:'I help restaurateurs and managers grow revenue — with wine, cocktails and staff who sell through knowledge, not pressure.',
-    proof1:'<b>11 years</b> at Finnhamn',
-    proof2:'Jury: Bartenders Choice Awards &amp; Waiter of the Year',
+    hero_h1:'Better operations – <em>stronger business.</em>',
+    hero_pitch:'More sales, better service and a wine list guests remember. I help restaurateurs and managers grow revenue — with wine, cocktails and staff who sell through knowledge, not pressure.',
+    proof1:'Solid experience in fine dining',
+    proof2:'Extensive experience in restaurant operations',
+    proof3:'Wine · Cocktails · Service',
     who:'For <b>restaurants, hotels, bars and new openings</b> — from volume dining to fine dining.',
     strengths_h2:'Where Sara <em>stands out</em>',
-    strengths_lead:'What separates a good restaurant from a profitable — and memorable — one.',
     st1_t:'New businesses &amp; openings',
     st1_p:'Concept, routines, team and drinks programme in place from day one.',
     st2_t:'Wine sourcing',
@@ -502,13 +500,13 @@
     s2_t:'On-site review', s2_p:'I see the business as guests and staff see it — menu, drinks, service, numbers.',
     s3_t:'Plan &amp; training', s3_p:'A concrete plan, training for the team, and follow-up until it sticks.',
     quotes_h2:'What clients say',
-    q1:'With Sara comes structure. She built our wine list, now one of the finest in the archipelago. It has brought us conferences — and boat guests make an extra stop for dinner.',
-    q2:'Sara helped us create a personal and exciting wine list that suits Rikstolvan and our guests. She makes the wine world accessible even to a less experienced audience.',
+    q1:'With Sara comes structure. Staff, finances, purchasing, weddings and conferences — every part is taken care of. Sara has been with us from the start in 2013. She set all our routines and built our wine list, now one of the finest in the archipelago. It has brought us conferences, and boat guests make an extra stop for a good dinner with something good to drink.',
+    q2:'With great knowledge, curiosity and attentiveness, Sara helped us create a personal and exciting wine list that suits Rikstolvan and our guests. She has a talent for finding exciting natural wines and making the wine world accessible even to a less experienced audience. Sara is also a genuine, warm and generous person who is a great pleasure to work with.',
     portrait_note:"Portrait photo to come — space for Sara's own pictures",
-    about_h2:'Sara Haij',
-    about_p1:'Restaurant consultant with <strong>11 years behind the wine list at Finnhamn</strong> and experience from Fäviken Magasinet, VYN, 108 in Copenhagen and Sepia in Sydney.',
-    about_p2:'Bar manager, restaurant manager and F&amp;B manager — I know what both volume dining and fine dining need to succeed.',
-    badge2:'International sommelier', badge3:'Jury · Bartenders Choice Awards', badge4:'Jury · Waiter of the Year',
+    about_h2:"Hi, I'm Sara",
+    about_p1:'I have spent <strong>over a decade behind the wine list at Finnhamn</strong>, with time at Fäviken Magasinet, VYN, 108 in Copenhagen and Sepia in Sydney.',
+    about_p2:'As a bar manager, restaurant manager and F&amp;B manager, I have learned what makes both volume dining and fine dining work: people who thrive, routines that hold, and drinks guests remember. That is the experience I bring into every assignment.',
+    badge2:'International sommelier', badge3:'Fine dining', badge4:'Restaurant operations &amp; leadership',
     contact_h2:'Let’s talk about your restaurant',
     contact_lead:'Tell me briefly about your business and what you would like to develop — and I will come back with next steps.',
     contact_role:'Restaurant consultant, Dip WSET',
